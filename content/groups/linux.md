@@ -1,8 +1,8 @@
 ---
-title: "Linux Club"
+title: "Linux"
 ---
 
-# Linux Club
+# Linux Group
 
 ## About Us
 

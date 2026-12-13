@@ -1,8 +1,8 @@
 ---
-title: "Competitive Programming Club"
+title: "Competitive Programming"
 ---
 
-# Competitive Programming Club
+# Competitive Programming Group
 
 ## About Us
 
@@ -29,7 +29,7 @@ At the weekly practices we drill questions, talk about methods, and solve proble
 - [Codeforces](https://codeforces.com)
   - Generally a different sort of question; often much more math-based, will frequently require more "trick"ish answers to solve things. Great site if you want to get practice in live contests as they regularly hold online contests with new questions.
 - [CSES](https://cses.fi)
-  - More straightforward practice. Questions are separated into topics and ordered within them by difficulty. 
+  - More straightforward practice. Questions are separated into topics and ordered within them by difficulty.
 - [AtCoder](https://atcoder.jp)
   - Also great for live contests. More difficult to find a pool of problems to work on; their problem archive is not open on the site (you just have to go back through past contests). Japanese site, so the content renders weirdly sometimes.
 - [USACO Guide](https://usaco.guide)

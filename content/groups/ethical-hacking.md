@@ -1,12 +1,12 @@
 ---
-title: "Ethical Hacking Club"
+title: "Ethical Hacking"
 ---
 
-# Ethical Hacking Club
+# Ethical Hacking Group
 
 ## About Us
 
-The Ethical Hacking Club is DSU's home for offensive security and red teaming. Our main focus is preparing for the Collegiate Penetration Testing Competition (CPTC), but you don't need to be on the CPTC team, or have any experience at all, to join us. If you're curious about how attackers think and want to learn by doing, you belong here.
+The Ethical Hacking Group is DSU's home for offensive security and red teaming. Our main focus is preparing for the Collegiate Penetration Testing Competition (CPTC), but you don't need to be on the CPTC team, or have any experience at all, to join us. If you're curious about how attackers think and want to learn by doing, you belong here.
 
 At meetings we work through hands-on labs on platforms like Hack The Box and TryHackMe, talk through techniques and methodology, and help each other get unstuck. Beginners and experienced members work side by side.
 

@@ -1,8 +1,8 @@
 ---
-title: "Embedded Security Club"
+title: "Embedded Security"
 ---
 
-# Embedded Security
+# Embedded Security Group
 
 ## Leaders
 

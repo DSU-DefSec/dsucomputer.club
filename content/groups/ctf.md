@@ -1,19 +1,19 @@
 ---
-title: "CTF Club"
+title: "CTF"
 ---
 
-# Capture The Flag (CTF) Club
+# Capture the Flag (CTF) Group
 
 ## About Us
 
-Hello! Welcome to CTF Club (also known as the Based CTFers)! Our mission is to enhance offensive cybersecurity tactics through the world of competitive cybersecurity.
+Hello! Welcome to CTF Group (also known as the Based CTFers)! Our mission is to enhance offensive cybersecurity tactics through the world of competitive cybersecurity.
 
 Jeopardy CTF competitions help you sharpen your cybersecurity skills by solving challenges to capture "flags" and earn points in a fun, gamified environment. All levels of experience from complete beginner to expert are welcome to drop in anytime! We'd love to have you come do CTFs with us!
 
 Additionally, compete in the
 [DSU CTF](https://ctf.club) throughout the school year!
 
-Stay up to date with the [#ctf-club](https://discord.com/channels/673707857337647134/1151243884312141844) channel in the Computer Club Discord and grab the ping role from Channels and Roles. Competitions and club meetings will be announced in [#dsu-announce](https://discord.com/channels/673707857337647134/882834952884985876)!
+Stay up to date with the [#ctf](https://discord.com/channels/673707857337647134/1151243884312141844) channel in the Computer Club Discord and grab the ping role from Channels and Roles. Competitions and club meetings will be announced in [#dsu-announce](https://discord.com/channels/673707857337647134/882834952884985876)!
 
 ## Our Leaders
 
@@ -33,8 +33,8 @@ Main meetings will also be streamed on Discord and YouTube for online participan
 
 ## Training Platforms (Only 100% FREE platforms are listed)
 
-*Note 1: Many of the platforms listed as "General Jeopardy CTF" may also include other topics, such as red teaming.*  
-*Note 2: Some platforms listed may have more content available with a paid subscription, however, they should also have plenty of free content.*
+_Note 1: Many of the platforms listed as "General Jeopardy CTF" may also include other topics, such as red teaming._  
+_Note 2: Some platforms listed may have more content available with a paid subscription, however, they should also have plenty of free content._
 
 - General Jeopardy CTF:
   - [DSU CTF](https://ctf.dsucomputer.club)
