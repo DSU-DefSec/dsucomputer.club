@@ -14,15 +14,15 @@ We will be going on various hackathons over the course of each semester, which w
 
 We meet bi-weekly to discuss hackathon strategies, share helpful tips, and explore interesting ideas and discoveries from hackathons.
 
-## Meeting Times
-
-Normal Computer Club meeting times: an occasional Tuesday from 6-7 pm CST
-
-Practice Sessions: TBA
-
 ## Our Leader
 
-Olamide Olosunde
+{{< param "leaders.hackathon.all" >}}
+
+## Meeting Times
+
+Main: {{< param "meetings.hackathon.primary" >}}
+
+Practice sessions: {{< param "meetings.hackathon.practice" >}}
 
 ## Resources
 - [Devpost](https://devpost.com/hackathons)

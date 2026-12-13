@@ -17,19 +17,19 @@ Stay up to date with the [#ctf-club](https://discord.com/channels/67370785733764
 
 ## Our Leaders
 
-Leaders: Lia Schmidt, Diksha Janaki Raman
+Leaders: {{< param "leaders.ctf.all" >}}
 
-Interns: Darpan Basnet, Riley Chavez, Omar Elsayed, Dean Deist, Evan Bhandari
+Interns: {{< param "leaders.ctf.interns" >}}
 
-Huge thanks to our leader alumni: Gwendolyn Vongkasemsiri, Brett VanOort, Iurii Chmykhun, Jacob Radford, Muhammad Essa, Benjamin Adedowole
+Huge thanks to our leader alumni: {{< param "leaders.ctf.alumni" >}}
 
 ## Meeting Times
 
-Main meeting: every Thursday from 6:00 PM to 7:00 PM CT in EH 100.
+Main meeting: {{< param "meetings.ctf.primary" >}}
 
-Practice sessions: TBA
+Practice sessions: {{< param "meetings.ctf.practice" >}}
 
-Meetings will also be streamed on Discord and YouTube for online participants.
+Main meetings will also be streamed on Discord and YouTube for online participants.
 
 ## Training Platforms (Only 100% FREE platforms are listed)
 

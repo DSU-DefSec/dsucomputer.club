@@ -10,12 +10,13 @@ Welcome! Have you heard that Linux is confusing? Come learn more about what Linu
 
 ## Our Leader
 
-Ethan Clark  
-Have a topic you want to hear about? Let Ethan know!
+{{< param "leaders.linux.all" >}}
+
+Have a topic you want to hear about? Let {{< param "leaders.linux.primary" >}} know!
 
 ## Meeting Times
 
-***Regular meetings:*** Every so often during the regular Computer Club meeting time (6 PM on Tuesdays)
+Main: {{< param "meetings.linux.primary" >}}
 
 ## General Resources
 

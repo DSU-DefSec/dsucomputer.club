@@ -14,17 +14,18 @@ title: "Officer and Group Leader Contact Information"
 
 ## Officers
 
-**Officer:** Malachi Reynolds  
-**Officer:** Tucker Henderson  
-**Officer:** Diksha Janaki Raman
+**Officers:** {{< param "leaders.officers.all" >}}  
+**President:** {{< param "leaders.officers.primary" >}}
 
 ## Group Leaders
 
-**CTF:** Lia Schmidt, Diksha Janaki Raman  
-**Ethical Hacking:** Tenzing Gurung  
-**Defensive Security:** Jon Reel  
-**Linux:** Ethan Clark, Miles Roberts  
-**Competitive Programming:** Josh Ganschow, Olamide Olosunde
+**Competitive Programming:** {{< param "leaders.prog.all" >}}  
+**CTF:** {{< param "leaders.ctf.all" >}}  
+**Defensive Security:** {{< param "leaders.defsec.all" >}}  
+**Embedded Security:** {{< param "leaders.embsec.all" >}}  
+**Ethical Hacking:** {{< param "leaders.eth.all" >}}  
+**Hackathons:** {{< param "leaders.hackathon.all" >}}  
+**Linux:** {{< param "leaders.linux.all" >}}
 
 ## IALab
 

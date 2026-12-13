@@ -1,0 +1,4 @@
+{{- $key := .Get 0 -}}
+{{- with site.Param $key -}}
+  {{- . -}}
+{{- end -}}

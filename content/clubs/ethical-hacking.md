@@ -12,13 +12,11 @@ At meetings we work through hands-on labs on platforms like Hack The Box and Try
 
 ## Leadership
 
-**President:** Tenzing Gurung
+{{< param "leaders.eth.all" >}}
 
 ## Meetings
 
-We meet during regular Computer Club hours:
-
-**Tuesdays and Thursdays, 6:00 to 7:00 PM CST**
+Main: {{< param "meetings.eth.primary" >}}
 
 Just show up. Bring a laptop if you have one.
 

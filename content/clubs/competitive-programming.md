@@ -10,15 +10,17 @@ We study algorithms and data structures and compete in the [International Colleg
 
 Beginners welcome, but we may be talking about more advanced topics; I always try to include some separate options for beginners for practice sessions.
 
-## Meeting Times
-
-Normal Computer Club meeting times: an occasional Tuesday from 6-7 pm CST
-
-We also hold a weekly practice session on Fridays from 7-8 pm where we drill questions, talk about methods, and solve problems together!
-
 ## Our Leader
 
-Josh Ganschow
+{{< param "leaders.prog.all" >}}
+
+## Meeting Times
+
+Main meeting: {{< param "meetings.prog.primary" >}}
+
+Practice sessions: {{< param "meetings.prog.practice" >}}
+
+At the weekly practices we drill questions, talk about methods, and solve problems together!
 
 ## Practice Resources
 

@@ -14,7 +14,10 @@ On this site, you'll find information pertaining to our club's groups, resources
 ## Our Groups
 |Group Name|Meeting Day and Time|Location|
 |----------|--------------------|--------|
-|Computer Club Topics|**Tuesdays**<br> 6-7 PM CT|EH 100|
-|CTF Club|**Thursdays**<br> 6-7 PM CT|EH 100|
-|Competitive Programming Practice Session|**Fridays**<br> 7-8 PM CT|SC 132|
+|Embedded Security|{{< param "meetings.embsec.primary" >}}|{{< param "meetings.embsec.primary_loc" >}}|
+|Computer Club Topics|{{< param "meetings.topics.primary" >}}|{{< param "meetings.topics.primary_loc" >}}|
+|CTF Club|{{< param "meetings.ctf.primary" >}}|{{< param "meetings.ctf.primary_loc" >}}|
+|Competitive Programming Practice Session|{{< param "meetings.prog.practice" >}}|{{< param "meetings.prog.practice_loc" >}}|
+|CTF Practice Session|{{< param "meetings.ctf.practice" >}}|{{< param "meetings.ctf.practice_loc" >}}|
+
 

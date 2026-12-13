@@ -19,3 +19,62 @@ theme = 'hugo-book'
   BookBreadcrumbs = true
   BookSearch = true
   BookSection = '/'
+
+[params.leaders]
+  [params.leaders.ctf]
+    primary = 'Lia'
+    all = 'Lia Schmidt, Riley Chavez, Evan Bhandari, Omar El-Sayed, Dean Deist'
+    interns = "None right now. Message us if you're interested"
+    alumni = 'Gwendolyn Vongkasemsiri, Brett VanOort, Iurii Chmykhun, Jacob Radford, Muhammad Essa, Benjamin Adedowole'
+  [params.leaders.defsec]
+    primary = 'Jon'
+    all = 'Jon Reel'
+  [params.leaders.embsec]
+    primary = 'Ihor'
+    all = 'Ihor Makhynia, Omar El-Sayed, Yen Fan, Ryan Meyer'
+  [params.leaders.eth]
+    primary = 'Tenzing'
+    all = 'Tenzing Gurung'
+  [params.leaders.hackathon]
+    primary = 'Ola'
+    all = 'Ola Olosunde'
+  [params.leaders.linux]
+    primary = 'Ethan'
+    all = 'Ethan Clark'
+  [params.leaders.prog]
+    primary = 'Josh'
+    all = 'Josh Ganschow'
+  [params.leaders.officers]
+    primary = 'Malachi'
+    all = 'Malachi Reynolds, Tucker Henderson, Boris Trifonov, Sage Olander, Lia Schmidt'
+
+[params.meetings]
+  [params.meetings.ctf]
+    primary = 'Thursdays 6-7 PM CT'
+    primary_loc = 'EH 100'
+    practice = 'Sundays 1-3 PM CT'
+    practice_loc = 'Alumni Room'
+  [params.meetings.defsec]
+    primary = 'Tuesdays 6-7 PM CT (rotation)'
+    primary_loc = 'EH 100'
+  [params.meetings.embsec]
+    primary = 'Mondays 6-7 PM CT'
+    primary_loc = 'BIT 117'
+  [params.meetings.eth]
+    primary = 'Tuesdays 6-7 PM CT (rotation)'
+    primary_loc = 'EH 100'
+  [params.meetings.hackathon]
+    primary = 'Tuesdays 6-7 PM CT (rotation)'
+    primary_loc = 'EH 100'
+    practice = 'TBA'
+  [params.meetings.linux]
+    primary = 'Tuesdays 6-7 PM CT (rotation)'
+    primary_loc = 'EH 100'
+  [params.meetings.prog]
+    primary = 'Tuesdays 6-7 PM CT (rotation)'
+    primary_loc = 'EH 100'
+    practice = 'Fridays 7-8 PM CT'
+    practice_loc = 'SC 132'
+  [params.meetings.topics]
+    primary = 'Tuesdays 6-7 PM CT (rotation)'
+    primary_loc = 'EH 100'

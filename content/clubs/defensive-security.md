@@ -10,12 +10,11 @@ The Defensive Security Club is a vibrant community of cybersecurity enthusiasts,
 
 ## Group Leaders
 
-Brayden Borges, Ethan Clark, and Malachi Reynolds
+{{< param "leaders.defsec.all" >}}
 
 ## Meeting Times
 
-- Regular meetings:
-  - Normal Computer Club meeting times Tuesday and Wednesday from 6-7 pm CST
+Main: {{< param "meetings.defsec.primary" >}}
 
 ## What You'll Find In Our Club
 
