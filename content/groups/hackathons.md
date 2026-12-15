@@ -2,7 +2,7 @@
 title: "Hackathons"
 ---
 
-# Hackathon Club
+# Hackathon Group
 
 ## About Us
 

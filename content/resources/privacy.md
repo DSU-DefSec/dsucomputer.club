@@ -6,7 +6,7 @@ title: "Computer Club Privacy Policy"
 
 Last Updated: `2023-09-04`
 
-This applies to Computer Club, Defsec Club, Offsec Club, Programming Club, and any other sub clubs. This policy does NOT apply to Wall Staring Club.
+This applies to Computer Club and any subgroups therein. This policy does NOT apply to Wall Staring Club.
 
 ## Personal Information
 
