@@ -12,9 +12,9 @@ On this site, you'll find information pertaining to our club's groups, resources
 **Website:** Right here  
 **Discord:** [Click to join](http://discord.defsec.club)
 
-## Our Groups
+## Our Meetings
 
-| Group Name                               | Meeting Day and Time                    | Location                                    |
+| Meeting Name                             | Meeting Day and Time                    | Location                                    |
 | ---------------------------------------- | --------------------------------------- | ------------------------------------------- |
 | Embedded Security                        | {{< param "meetings.embsec.primary" >}} | {{< param "meetings.embsec.primary_loc" >}} |
 | Computer Club Topics                     | {{< param "meetings.topics.primary" >}} | {{< param "meetings.topics.primary_loc" >}} |
